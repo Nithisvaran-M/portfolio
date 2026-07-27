@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#05060a" />
+<title>Nithisvaran M — Cyber Security Analyst &amp; Security Tool Developer</title>
+<meta name="description" content="Portfolio of Nithisvaran M — Cybersecurity Analyst and VAPT/SOC practitioner skilled in OWASP Top 10, network reconnaissance, incident response, digital forensics, malware triage and defensive tooling." />
+<meta name="author" content="Nithisvaran M" />
+<meta name="keywords" content="Nithisvaran M, cyber security, VAPT, SOC operations, OWASP Top 10, TryHackMe, digital forensics, malware analysis, AuthShield, Kumari Pro, security analyst Chennai India" />
+<meta property="og:title" content="Nithisvaran M — Cyber Security Analyst" />
+<meta property="og:description" content="VAPT, SOC operations, OWASP Top 10, incident response, digital forensics, malware triage and defensive security tooling." />
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/228212892?v=4" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="pre-inner">
+    <div class="pre-logo">
+      <svg viewBox="0 0 100 100" class="pre-shield" aria-hidden="true">
+        <path class="shield-path" d="M50 6 L88 20 V50 C88 74 70 89 50 95 C30 89 12 74 12 50 V20 Z"/>
+        <path class="shield-tick" d="M33 51 L45 63 L69 37"/>
+      </svg>
+    </div>
+    <div class="pre-name">NITHISVARAN&nbsp;M</div>
+    <div class="pre-bar"><span id="preBar"></span></div>
+    <div class="pre-status" id="preStatus">initialising secure session…</div>
+  </div>
+</div>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress"><span id="scrollBar"></span></div>
+
+<!-- ============ BACKGROUND FX ============ -->
+<canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-orb orb-1" aria-hidden="true"></div>
+<div class="bg-orb orb-2" aria-hidden="true"></div>
+<div class="bg-noise" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="Home">
+    <span class="brand-mark">N</span>
+    <span class="brand-text">Nithisvaran<em>.M</em></span>
+  </a>
+
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#home" class="nav-link active"><span>01.</span> Home</a>
+    <a href="#about" class="nav-link"><span>02.</span> About</a>
+    <a href="#skills" class="nav-link"><span>03.</span> Expertise</a>
+    <a href="#resume" class="nav-link"><span>04.</span> Resume</a>
+    <a href="#projects" class="nav-link"><span>05.</span> Projects</a>
+    <a href="#github" class="nav-link"><span>06.</span> Activity</a>
+    <a href="#journey" class="nav-link"><span>07.</span> Journey</a>
+    <a href="#contact" class="nav-link"><span>08.</span> Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <a class="hire-mini magnetic" href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" aria-label="Hire Nithisvaran on LinkedIn">Hire Me</a>
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle colour theme" title="Toggle theme">
+      <svg class="ico-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="pill reveal" data-delay="0">
+        <span class="ping"></span> Available immediately · VAPT / SOC / Cyber Security
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line reveal" data-delay="60">Hi, I'm <span class="grad">Nithisvaran</span></span>
+        <span class="line reveal" data-delay="110">a <span class="grad">Cyber Security</span></span>
+        <span class="line reveal" data-delay="160"><span class="type-wrap"><span id="typed" class="typed"></span><span class="caret">|</span></span></span>
+      </h1>
+
+      <p class="hero-sub reveal" data-delay="200">
+        Results-driven <strong>Cybersecurity Analyst</strong> from <strong>Chennai, India</strong>
+        with hands-on <strong>VAPT</strong>, <strong>SOC operations</strong> and <strong>threat detection</strong> practice.
+        I work across OWASP Top 10 exploitation, network reconnaissance, incident response,
+        digital forensics and malware triage — then turn that knowledge into privacy-first
+        defensive tools.
+      </p>
+
+      <div class="domain-strip reveal" data-delay="230">
+        <span>🔐 VAPT</span><span>🛡️ SOC Ops</span><span>⚠️ OWASP Top 10</span>
+        <span>🔍 Forensics</span><span>🦠 Malware Triage</span><span>🐧 Kali Linux</span>
+      </div>
+
+      <div class="hero-cta reveal" data-delay="260">
+        <a href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" class="btn btn-primary magnetic hire-btn">
+          <span>Hire Me on LinkedIn</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#resume" class="btn btn-ghost magnetic"><span>View resume proof</span></a>
+        <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener" class="btn btn-ghost magnetic"><span>View GitHub</span></a>
+      </div>
+
+      <div class="hero-social reveal" data-delay="320">
+        <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener" class="soc" aria-label="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.78-1.34-1.78-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" class="soc" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.24 8.25h4.5V24H.24zM8.34 8.25h4.31v2.15h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V24h-4.5v-6.94c0-1.66-.03-3.79-2.31-3.79-2.31 0-2.67 1.8-2.67 3.67V24h-4.5z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="#contact" class="soc" aria-label="Contact section">
+          <svg viewBox="0 0 24 24"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+          <span>Contact</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" data-delay="180">
+      <div class="avatar-stage" id="avatarStage">
+        <div class="ring ring-a"></div>
+        <div class="ring ring-b"></div>
+        <div class="ring ring-c"></div>
+        <div class="avatar-frame">
+          <img src="https://avatars.githubusercontent.com/u/228212892?v=4" alt="Nithisvaran M" loading="eager" width="260" height="260" />
+          <div class="scanline"></div>
+        </div>
+        <div class="chip chip-1">🛡️ Security</div>
+        <div class="chip chip-2">🔍 Forensics</div>
+        <div class="chip chip-3">🐧 Linux</div>
+      </div>
+
+      <div class="terminal">
+        <div class="term-bar"><i></i><i></i><i></i><span>nithis@portfolio: ~</span></div>
+        <pre class="term-body"><code><span class="c-dim">$</span> whoami
+<span class="c-ok">nithisvaran-m</span>
+<span class="c-dim">$</span> cat security-profile.json
+{
+  <span class="c-key">"role"</span>:     <span class="c-str">"cyber security analyst"</span>,
+  <span class="c-key">"focus"</span>:   [<span class="c-str">"vapt"</span>, <span class="c-str">"soc"</span>, <span class="c-str">"incident-response"</span>],
+  <span class="c-key">"tools"</span>:   [<span class="c-str">"nmap"</span>, <span class="c-str">"burp"</span>, <span class="c-str">"metasploit"</span>, <span class="c-str">"wireshark"</span>],
+  <span class="c-key">"ctf"</span>:     <span class="c-str">"tryhackme + active competitor"</span>,
+  <span class="c-key">"contact"</span>: [<span class="c-str">"linkedin"</span>, <span class="c-str">"github"</span>]
+}
+<span class="c-dim">$</span> <span class="blink">_</span></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span class="mouse"><i></i></span><em>scroll</em></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>CYBER SECURITY ✦ DIGITAL FORENSICS ✦ PASSWORD SECURITY ✦ MALWARE TRIAGE ✦ ENTROPY ANALYSIS ✦ LINUX HARDENING ✦ OSINT ✦ THREAT ANALYSIS ✦ INCIDENT TRIAGE ✦ PRIVACY ENGINEERING ✦</span>
+    <span>CYBER SECURITY ✦ DIGITAL FORENSICS ✦ PASSWORD SECURITY ✦ MALWARE TRIAGE ✦ ENTROPY ANALYSIS ✦ LINUX HARDENING ✦ OSINT ✦ THREAT ANALYSIS ✦ INCIDENT TRIAGE ✦ PRIVACY ENGINEERING ✦</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">02</span>
+      <h2 class="sec-title">About <span class="grad">me</span></h2>
+      <p class="sec-sub">Security first — everything else is a tool that serves it.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm <strong>Nithisvaran M</strong>, a <strong>Cybersecurity Analyst</strong> from Chennai, India.
+          My resume focus is clear: <strong>hands-on VAPT</strong>, <strong>SOC operations</strong>,
+          <strong>threat detection</strong>, OWASP Top 10 exploitation, network reconnaissance and
+          incident response. I am also an active <strong>CTF competitor</strong> and
+          <strong>TryHackMe practitioner</strong> working through web exploitation, privilege escalation,
+          Active Directory exploitation, reverse engineering, crypto and forensics.
+        </p>
+        <p>
+          <strong>Authentication security</strong> is one of my strongest practical areas. <strong>AuthShield</strong> is my
+          password strength analyzer: it computes real <strong>Shannon entropy</strong>, scores credentials
+          against common attack patterns, and estimates realistic brute-force crack times. It uses a
+          cryptographic scoring engine, secure password generation and a Flask-backed cyber-themed UI.
+        </p>
+        <p>
+          <strong>Digital forensics and malware triage</strong> are the other major pillar. <strong>Kumari Pro</strong> is a
+          four-tool investigation suite: a <strong>metadata viewer</strong> for file artefacts, a
+          <strong>CyberChef-style transform bench</strong> for encoding and hashing chains, a
+          <strong>malware scanner</strong>, and a <strong>strings + GREP extractor</strong> for pulling
+          indicators out of binaries. It is built around the kind of fast evidence collection an analyst needs.
+        </p>
+        <p>
+          In my VAPT internship I worked with <strong>Nmap</strong>, <strong>Burp Suite</strong>,
+          <strong>Metasploit</strong>, <strong>Wireshark</strong> and <strong>Nikto</strong>, mapped findings to
+          <strong>MITRE ATT&amp;CK</strong>, supported SOC-style log monitoring and alert triage, and wrote
+          PoC-driven vulnerability reports with CVSS scoring and remediation steps. Programming and AI are
+          supporting skills; the profession I am building toward is <strong>Cyber Security</strong>.
+        </p>
+
+        <ul class="about-facts">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Location: <strong>Chennai, India</strong> · availability: <strong>immediate</strong></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Core domain: <strong>VAPT · SOC operations · incident response</strong></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Tooling: <strong>Nmap · Burp Suite · Metasploit · Wireshark · Nikto</strong></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Target roles: <strong>SOC analyst · VAPT intern · security analyst</strong></li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Code &amp; AI are <strong>supporting skills</strong>, not the headline</li>
+        </ul>
+      </div>
+
+      <aside class="about-side">
+        <div class="stat-grid">
+          <div class="stat-card reveal glass" data-tilt>
+            <div class="stat-num" data-count="8.3">0</div>
+            <div class="stat-lbl">B.E. Cyber Security CGPA</div>
+          </div>
+          <div class="stat-card reveal glass" data-tilt>
+            <div class="stat-num" data-count="5">0</div>
+            <div class="stat-lbl">Security certifications</div>
+          </div>
+          <div class="stat-card reveal glass" data-tilt>
+            <div class="stat-num" data-count="30" data-suffix="+">0</div>
+            <div class="stat-lbl">Threat signatures in scanner</div>
+          </div>
+          <div class="stat-card reveal glass" data-tilt>
+            <div class="stat-num" data-count="20" data-suffix="+">0</div>
+            <div class="stat-lbl">Cipher formats supported</div>
+          </div>
+        </div>
+
+        <div class="quote-card glass reveal">
+          <svg class="q-mark" viewBox="0 0 24 24"><path d="M7 7h4v4c0 3-2 5-5 5V13h1zM16 7h4v4c0 3-2 5-5 5V13h1z"/></svg>
+          <p>Assume breach. Minimise trust. Never let sensitive data leave the device it was born on.</p>
+        </div>
+
+        <div class="creed glass reveal">
+          <h4>🔒 My security creed</h4>
+          <ul>
+            <li><b>Validate risk</b> — every report needs proof-of-concept evidence</li>
+            <li><b>Map the kill chain</b> — use MITRE ATT&amp;CK to explain attacker behaviour</li>
+            <li><b>Retest after patching</b> — remediation is not complete until verified</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title">Security <span class="grad">expertise</span></h2>
+      <p class="sec-sub">Weighted honestly — security leads, supporting skills follow.</p>
+    </div>
+
+    <div class="skill-tabs reveal" id="skillTabs">
+      <button class="stab active" data-cat="security">🛡️ Core Security <b class="w">Primary</b></button>
+      <button class="stab" data-cat="forensics">🔍 Forensics &amp; Malware <b class="w">Primary</b></button>
+      <button class="stab" data-cat="defense">🐧 Systems &amp; Defence <b class="w">Strong</b></button>
+      <button class="stab" data-cat="code">⌨️ Programming <b class="w s">Support</b></button>
+      <button class="stab" data-cat="ai">🤖 AI <b class="w s">Support</b></button>
+    </div>
+
+    <div class="skill-panels" id="skillPanels"></div>
+
+    <div class="learn-strip reveal glass">
+      <h3>🎯 Resume-backed security stack</h3>
+      <p>Tools, protocols and workflows listed in your resume:</p>
+      <div class="chips">
+        <span>Nmap</span><span>Burp Suite</span><span>Metasploit</span><span>Wireshark</span><span>Nikto</span>
+        <span>OWASP Top 10</span><span>MITRE ATT&amp;CK</span><span>SIEM</span><span>Log Analysis</span>
+        <span>Alert Triage</span><span>Incident Response</span><span>TCP/IP</span><span>DNS</span><span>SSL/TLS</span>
+      </div>
+    </div>
+
+    <div class="learn-strip reveal glass sub">
+      <h3>📚 Supporting skills in progress</h3>
+      <p>Useful, but secondary to the security work:</p>
+      <div class="chips">
+        <span>Backend architecture</span><span>Databases &amp; SQL</span><span>API design</span><span>Testing &amp; CI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section id="resume" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2 class="sec-title">Resume <span class="grad">proof</span></h2>
+      <p class="sec-sub">Pulled from your resume: VAPT internship, education, certifications and security stack.</p>
+    </div>
+
+    <div class="resume-grid">
+      <article class="resume-main glass reveal" data-tilt>
+        <div class="resume-kicker">Professional Summary</div>
+        <h3>Cybersecurity Analyst focused on VAPT, SOC operations and threat detection</h3>
+        <p>
+          Results-driven Cybersecurity Analyst with hands-on VAPT, SOC ops and threat detection.
+          Active CTF competitor and TryHackMe practitioner skilled in OWASP Top 10 exploitation,
+          network reconnaissance and incident response. Delivers CVSS-scored vulnerability reports
+          with PoC-driven remediation strategies.
+        </p>
+        <div class="resume-actions">
+          <a class="btn btn-primary magnetic" href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top">
+            <span>Hire Me on LinkedIn</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost magnetic" href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener"><span>Review GitHub</span></a>
+        </div>
+      </article>
+
+      <aside class="resume-contact glass reveal">
+        <h3>Contact links</h3>
+        <a href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top"><strong>LinkedIn</strong><span>nithisvaran-m-820652370</span></a>
+        <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener"><strong>GitHub</strong><span>@Nithisvaran-M</span></a>
+        <p>Chennai, India · Availability: Immediate</p>
+      </aside>
+    </div>
+
+    <div class="experience-grid">
+      <article class="exp-card glass reveal">
+        <div class="exp-top">
+          <span class="resume-kicker">Professional Experience</span>
+          <span class="exp-date">Dec 2025 - Jan 2026</span>
+        </div>
+        <h3>VAPT Intern · Enzodent Net Pvt Ltd, Chennai</h3>
+        <ul>
+          <li>Executed web application and network penetration tests, identifying critical and medium-risk vulnerabilities with CVSS scoring.</li>
+          <li>Mapped attack surfaces through Nmap and Wireshark reconnaissance and misconfiguration detection.</li>
+          <li>Exploited OWASP Top 10 vulnerabilities such as SQLi, XSS, IDOR and broken authentication using Burp Suite and Metasploit.</li>
+          <li>Supported SOC-style real-time log monitoring, alert correlation and threat triage.</li>
+          <li>Delivered PoC-driven assessment reports with risk ratings and remediation roadmaps.</li>
+          <li>Validated patch effectiveness through post-remediation retesting.</li>
+        </ul>
+      </article>
+
+      <article class="exp-card glass reveal">
+        <div class="exp-top">
+          <span class="resume-kicker">Education</span>
+          <span class="exp-date">2021 - 2027</span>
+        </div>
+        <h3>B.E. Cyber Security · CGPA 8.3</h3>
+        <p>Prince Dr. K. Vasudevan College of Engg. &amp; Tech, Chennai</p>
+        <div class="edu-list">
+          <span>HSC · Computer Science · State Board Tamil Nadu · 73%</span>
+          <span>SSLC · State Board Tamil Nadu · All Pass</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="resume-columns">
+      <div class="resume-block glass reveal">
+        <h3>Technical Stack</h3>
+        <div class="resume-tags">
+          <span>Nmap</span><span>Burp Suite</span><span>Metasploit</span><span>Wireshark</span><span>Nikto</span>
+          <span>Kali Linux</span><span>Windows</span><span>VMware</span><span>TCP/IP</span><span>DNS</span>
+          <span>HTTP/HTTPS</span><span>SSL/TLS</span><span>SSH</span><span>SIEM</span><span>Alert Triage</span>
+          <span>Incident Response</span><span>Python</span><span>Java</span><span>C/C++</span><span>SQL</span><span>Bash</span>
+        </div>
+      </div>
+
+      <div class="resume-block glass reveal">
+        <h3>Certifications</h3>
+        <ul class="cert-list">
+          <li>Certified Network Security Practitioner (CNSP)</li>
+          <li>Certified Cyber Intelligence Officer (CCIO)</li>
+          <li>Certified Cybersecurity Expert Practitioner (CCEP)</li>
+          <li>Certified Ethical Hacking &amp; Penetration Tester (CEHPT)</li>
+          <li>Certified Web Application Pentester (CWAP)</li>
+        </ul>
+      </div>
+
+      <div class="resume-block glass reveal">
+        <h3>Security Practice</h3>
+        <ul class="cert-list">
+          <li><strong>CTF:</strong> web exploitation, crypto, reverse engineering, forensics</li>
+          <li><strong>TryHackMe:</strong> pentesting, privilege escalation, AD exploitation</li>
+          <li><strong>Research:</strong> threats, zero-days and security writeups</li>
+          <li><strong>Languages:</strong> Tamil native, English professional</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">05</span>
+      <h2 class="sec-title">Security <span class="grad">projects</span></h2>
+      <p class="sec-sub">Real, public, defensive tooling — plus a few supporting builds.</p>
+    </div>
+
+    <div class="filters reveal" id="filters">
+      <button class="filt active" data-f="security">🛡️ Security</button>
+      <button class="filt" data-f="forensics">🔍 Forensics</button>
+      <button class="filt" data-f="linux">🐧 Linux</button>
+      <button class="filt" data-f="other">Other work</button>
+      <button class="filt" data-f="all">All</button>
+    </div>
+
+    <div class="proj-grid" id="projGrid"></div>
+
+    <div class="more-cta reveal">
+      <a href="https://github.com/Nithisvaran-M?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost magnetic">
+        <span>See all repositories on GitHub</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GITHUB ACTIVITY ============ -->
+<section id="github" class="section alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">06</span>
+      <h2 class="sec-title">Live GitHub <span class="grad">activity</span></h2>
+      <p class="sec-sub">Pulled straight from the GitHub API — nothing hard-coded.</p>
+    </div>
+
+    <div class="gh-wrap">
+      <div class="gh-profile glass reveal" data-tilt>
+        <img src="https://avatars.githubusercontent.com/u/228212892?v=4" alt="Nithisvaran M avatar" class="gh-av" width="88" height="88" />
+        <div>
+          <h3 id="ghName">Nithisvaran M</h3>
+          <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener" class="gh-login">@Nithisvaran-M</a>
+          <p class="gh-loc">📍 <span id="ghLoc">India</span></p>
+        </div>
+        <div class="gh-mini">
+          <div><b id="ghRepos">—</b><small>repos</small></div>
+          <div><b id="ghFollowers">—</b><small>followers</small></div>
+          <div><b id="ghFollowing">—</b><small>following</small></div>
+        </div>
+      </div>
+
+      <div class="gh-langs glass reveal">
+        <h3>Language footprint</h3>
+        <div id="langBars" class="lang-bars"><div class="ldr">Loading languages…</div></div>
+      </div>
+    </div>
+
+    <div class="gh-repos" id="ghRepos-list"><div class="ldr">Fetching latest repositories…</div></div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section id="journey" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">07</span>
+      <h2 class="sec-title">Security <span class="grad">journey</span></h2>
+      <p class="sec-sub">Real milestones, dated by my own commit history.</p>
+    </div>
+
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">08</span>
+      <h2 class="sec-title">Let's <span class="grad">connect</span></h2>
+      <p class="sec-sub">Security internships, SOC roles, collaboration — or just to talk infosec.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-cards">
+        <a href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" class="cc glass reveal" data-tilt>
+          <span class="cc-ico li"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.24 8.25h4.5V24H.24zM8.34 8.25h4.31v2.15h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V24h-4.5v-6.94c0-1.66-.03-3.79-2.31-3.79-2.31 0-2.67 1.8-2.67 3.67V24h-4.5z"/></svg></span>
+          <div><h4>LinkedIn</h4><p>Best way to reach me for hiring and collaboration</p></div>
+          <svg class="cc-go" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+
+        <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener" class="cc glass reveal" data-tilt>
+          <span class="cc-ico gh"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.78-1.34-1.78-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5z"/></svg></span>
+          <div><h4>GitHub</h4><p>Source code for everything you see</p></div>
+          <svg class="cc-go" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+
+        <div class="cc glass reveal availability">
+          <span class="cc-ico av"><span class="ping"></span></span>
+          <div><h4>Available immediately</h4><p>VAPT intern · SOC analyst · security analyst · AppSec</p></div>
+        </div>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm" novalidate>
+        <h3>Draft a LinkedIn message</h3>
+        <p class="cf-note">Fill this in — I'll format and copy it, then open LinkedIn so you can paste it into a DM.</p>
+        <div class="field">
+          <input type="text" id="cfName" required placeholder=" " autocomplete="name" />
+          <label for="cfName">Your name</label>
+        </div>
+        <div class="field">
+          <input type="text" id="cfSubject" required placeholder=" " />
+          <label for="cfSubject">Subject</label>
+        </div>
+        <div class="field">
+          <textarea id="cfMsg" rows="5" required placeholder=" "></textarea>
+          <label for="cfMsg">Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary full magnetic">
+          <span>Copy &amp; open LinkedIn</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="cf-status" id="cfStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="f-brand">
+      <span class="brand-mark">N</span>
+      <div>
+        <strong>Nithisvaran M</strong>
+        <small>Cyber Security Analyst &amp; Tool Developer · India</small>
+      </div>
+    </div>
+    <nav class="f-links">
+      <a href="#about">About</a><a href="#skills">Expertise</a><a href="#resume">Resume</a><a href="#projects">Projects</a>
+      <a href="#github">Activity</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="f-soc">
+      <a href="https://github.com/Nithisvaran-M" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.2c-3.34.73-4.04-1.4-4.04-1.4-.55-1.4-1.34-1.78-1.34-1.78-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.18 0 0 1-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.63-2.8 5.65-5.48 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57A12 12 0 0 0 12 .5z"/></svg></a>
+      <a href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.24 8.25h4.5V24H.24zM8.34 8.25h4.31v2.15h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V24h-4.5v-6.94c0-1.66-.03-3.79-2.31-3.79-2.31 0-2.67 1.8-2.67 3.67V24h-4.5z"/></svg></a>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span>© <span id="yr"></span> Nithisvaran M · Cybersecurity Analyst · Hand-coded with HTML, CSS &amp; vanilla JS</span>
+    <span class="f-dot">·</span>
+    <span>No frameworks. No trackers.</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<a class="float-hire magnetic" href="https://www.linkedin.com/in/nithisvaran-m-820652370/" target="_top" aria-label="Hire Nithisvaran on LinkedIn">
+  <span>Hire Me</span>
+</a>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script type="module" src="./script.js"></script>
+</body>
+</html>
